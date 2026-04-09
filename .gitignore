@@ -1,0 +1,25 @@
+# Build
+out/
+target/
+build/
+*.class
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.project
+.classpath
+.settings/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local / runtime
+*.log
+
+# 本地环境安装包（体积大，勿提交；见 docs/SETUP.md）
+文件/
