@@ -11,7 +11,6 @@
 | **Description（中文，可选）** | Java 桌面哈哈镜：摄像头实时几何变形、截图与录制（Swing + JMF）。 |
 | **Topics** | `java`, `swing`, `jmf`, `webcam`, `funhouse-mirror`, `desktop`, `image-processing` |
 
-备选仓库名：`hahamirror` · `funhouse-mirror-jmf`（更强调技术栈）。
 
 ## 功能概览
 
